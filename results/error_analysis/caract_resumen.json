@@ -1,0 +1,1425 @@
+{
+ "n_fallan": 130,
+ "n_aciertan": 520,
+ "variables": [
+  {
+   "grupo": "imagen",
+   "variable": "img_mean",
+   "mediana_fallan": 124.04214096069336,
+   "mediana_aciertan": 133.0266342163086,
+   "AUC": 0.4432544378698225,
+   "p": 0.045193221346700056,
+   "p_holm": 0.2737862532782617
+  },
+  {
+   "grupo": "imagen",
+   "variable": "img_std",
+   "mediana_fallan": 35.992122650146484,
+   "mediana_aciertan": 34.74379539489746,
+   "AUC": 0.511094674556213,
+   "p": 0.6955165138974742,
+   "p_holm": 1.0
+  },
+  {
+   "grupo": "imagen",
+   "variable": "dyn_range",
+   "mediana_fallan": 172.0,
+   "mediana_aciertan": 163.0,
+   "AUC": 0.5348150887573965,
+   "p": 0.21915900978915903,
+   "p_holm": 0.8766360391566361
+  },
+  {
+   "grupo": "imagen",
+   "variable": "noise_sigma",
+   "mediana_fallan": 0.8327102315179077,
+   "mediana_aciertan": 0.7690920669772585,
+   "AUC": 0.5963905325443787,
+   "p": 0.0006681755635945259,
+   "p_holm": 0.0073499311995397845
+  },
+  {
+   "grupo": "imagen",
+   "variable": "sharpness",
+   "mediana_fallan": 21.806815147399902,
+   "mediana_aciertan": 19.83164405822754,
+   "AUC": 0.5556508875739645,
+   "p": 0.04950578074414824,
+   "p_holm": 0.2737862532782617
+  },
+  {
+   "grupo": "imagen",
+   "variable": "border_frac",
+   "mediana_fallan": 0.008716583251953125,
+   "mediana_aciertan": 0.0077533721923828125,
+   "AUC": 0.5574556213017752,
+   "p": 0.03911232189689453,
+   "p_holm": 0.2737862532782617
+  },
+  {
+   "grupo": "imagen",
+   "variable": "vessel_frac",
+   "mediana_fallan": 0.03526715297324985,
+   "mediana_aciertan": 0.0341174486484761,
+   "AUC": 0.5285059171597634,
+   "p": 0.31441799596869635,
+   "p_holm": 0.943253987906089
+  },
+  {
+   "grupo": "imagen",
+   "variable": "vessel_contrast",
+   "mediana_fallan": 49.0,
+   "mediana_aciertan": 30.0,
+   "AUC": 0.5871227810650888,
+   "p": 0.0021022771075690986,
+   "p_holm": 0.021022771075690987
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "n_lesions",
+   "mediana_fallan": 1.0,
+   "mediana_aciertan": 1.0,
+   "AUC": 0.433491124260355,
+   "p": 0.004927379068523151,
+   "p_holm": 0.04434641161670835
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "min_lesion_area",
+   "mediana_fallan": 620.5,
+   "mediana_aciertan": 1137.5,
+   "AUC": 0.2610207100591716,
+   "p": 3.2924599159610286e-17,
+   "p_holm": 4.60944388234544e-16
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "total_lesion_area",
+   "mediana_fallan": 895.0,
+   "mediana_aciertan": 1939.0,
+   "AUC": 0.19722633136094675,
+   "p": 1.163103661922539e-26,
+   "p_holm": 1.8609658590760625e-25
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "max_elongation",
+   "mediana_fallan": 3.408695680376782,
+   "mediana_aciertan": 4.259616456068438,
+   "AUC": 0.325103550295858,
+   "p": 6.676661136818969e-10,
+   "p_holm": 8.67965947786466e-09
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "min_on_vessel",
+   "mediana_fallan": 0.7516401207715224,
+   "mediana_aciertan": 0.8161081492764661,
+   "AUC": 0.42613165680473375,
+   "p": 0.009125927611891517,
+   "p_holm": 0.07300742089513214
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "min_lesion_contrast",
+   "mediana_fallan": 10.622691686489993,
+   "mediana_aciertan": 14.120513770661525,
+   "AUC": 0.39784023668639057,
+   "p": 0.00031099104406798265,
+   "p_holm": 0.003731892528815792
+  },
+  {
+   "grupo": "etiqueta",
+   "variable": "inconsistent_pair",
+   "mediana_fallan": 0.0,
+   "mediana_aciertan": 0.0,
+   "AUC": 0.5028846153846155,
+   "p": 0.7457332526151103,
+   "p_holm": 1.0
+  },
+  {
+   "grupo": "modelo",
+   "variable": "p_max_outside_gt",
+   "mediana_fallan": 0.8127451241016388,
+   "mediana_aciertan": 0.5,
+   "AUC": 0.7592085798816568,
+   "p": 4.930377878129693e-20,
+   "p_holm": 7.39556681719454e-19
+  },
+  {
+   "grupo": "modelo",
+   "variable": "model_agreement",
+   "mediana_fallan": 0.5130530161869061,
+   "mediana_aciertan": 0.8389590375309504,
+   "AUC": 0.16911982248520713,
+   "p": 1.5951479173742298e-31,
+   "p_holm": 2.7117514595361905e-30
+  }
+ ],
+ "auc_por_grupo": {
+  "solo imagen": 0.628491124260355,
+  "solo etiqueta": 0.8070118343195267,
+  "solo modelo": 0.9251701183431953,
+  "imagen + etiqueta": 0.8157100591715976,
+  "todas": 0.9414497041420119
+ },
+ "clasificacion_fallos": {
+  "probable problema de etiqueta": 35,
+  "probable imagen difícil": 19,
+  "ambos": 45,
+  "sin explicar": 31
+ },
+ "señales_en_fallos": {
+  "polígono en buena parte fuera del vaso": 33,
+  "ambos modelos coinciden con alta confianza fuera de la etiqueta": 56,
+  "dyn_range": 15,
+  "sharpness": 13,
+  "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)": 7,
+  "noise_sigma": 17,
+  "vessel_contrast": 10,
+  "fotograma con etiquetas inconsistentes respecto de otro de la secuencia": 5,
+  "vessel_frac": 17,
+  "máscara vacía": 1
+ },
+ "frecuencia_en_aciertos": {
+  "imagen difícil": 0.4269230769230769,
+  "señal de etiqueta": 0.36153846153846153
+ },
+ "umbrales_imagen_dificil": {
+  "vessel_contrast": 3.0,
+  "dyn_range": 107.0,
+  "vessel_frac": 0.014412358134036629,
+  "sharpness": 10.42798547744751,
+  "noise_sigma": 1.019200052783975
+ },
+ "fallos": [
+  {
+   "id": "train/107.png",
+   "dice": 0.087,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/110.png",
+   "dice": 0.297,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/111.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range",
+    "sharpness"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/112.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)"
+   ]
+  },
+  {
+   "id": "train/113.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/123.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/124.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/131.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/150.png",
+   "dice": 0.011,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/156.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/164.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/165.png",
+   "dice": 0.066,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "vessel_contrast",
+    "sharpness"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/170.png",
+   "dice": 0.261,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "fotograma con etiquetas inconsistentes respecto de otro de la secuencia"
+   ]
+  },
+  {
+   "id": "train/172.png",
+   "dice": 0.011,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/177.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/18.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/189.png",
+   "dice": 0.208,
+   "clase": "ambos",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/197.png",
+   "dice": 0.252,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/198.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/199.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/200.png",
+   "dice": 0.276,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/203.png",
+   "dice": 0.282,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/218.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "máscara vacía"
+   ]
+  },
+  {
+   "id": "train/224.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/236.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/24.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "fotograma con etiquetas inconsistentes respecto de otro de la secuencia"
+   ]
+  },
+  {
+   "id": "train/250.png",
+   "dice": 0.233,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/271.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/289.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/292.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac",
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/295.png",
+   "dice": 0.287,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/297.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/310.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/326.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac",
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/33.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/332.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/346.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/358.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/360.png",
+   "dice": 0.278,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/361.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/375.png",
+   "dice": 0.183,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/379.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/385.png",
+   "dice": 0.209,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/397.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/4.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/416.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/427.png",
+   "dice": 0.255,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/434.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/44.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/442.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/443.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac",
+    "sharpness"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/445.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/481.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range",
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso",
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)"
+   ]
+  },
+  {
+   "id": "train/485.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/492.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)"
+   ]
+  },
+  {
+   "id": "train/494.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/50.png",
+   "dice": 0.047,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/500.png",
+   "dice": 0.204,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/508.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/532.png",
+   "dice": 0.041,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/533.png",
+   "dice": 0.266,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/538.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/545.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "dyn_range",
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/547.png",
+   "dice": 0.282,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/574.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/596.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/606.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/61.png",
+   "dice": 0.021,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso",
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)"
+   ]
+  },
+  {
+   "id": "train/628.png",
+   "dice": 0.258,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/647.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/648.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/659.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)"
+   ]
+  },
+  {
+   "id": "train/665.png",
+   "dice": 0.296,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/666.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/667.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/672.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/683.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/685.png",
+   "dice": 0.149,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/687.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/7.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/70.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/719.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/731.png",
+   "dice": 0.169,
+   "clase": "ambos",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/735.png",
+   "dice": 0.179,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/744.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/757.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "fotograma con etiquetas inconsistentes respecto de otro de la secuencia"
+   ]
+  },
+  {
+   "id": "train/763.png",
+   "dice": 0.206,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/772.png",
+   "dice": 0.092,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/773.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/776.png",
+   "dice": 0.249,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/781.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/794.png",
+   "dice": 0.278,
+   "clase": "ambos",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/812.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/822.png",
+   "dice": 0.296,
+   "clase": "ambos",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/828.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/831.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/833.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/851.png",
+   "dice": 0.182,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "fotograma con etiquetas inconsistentes respecto de otro de la secuencia"
+   ]
+  },
+  {
+   "id": "train/853.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/855.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "dyn_range"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/873.png",
+   "dice": 0.266,
+   "clase": "ambos",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/88.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/889.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "train/903.png",
+   "dice": 0.053,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/917.png",
+   "dice": 0.001,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso",
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)",
+    "fotograma con etiquetas inconsistentes respecto de otro de la secuencia"
+   ]
+  },
+  {
+   "id": "train/937.png",
+   "dice": 0.124,
+   "clase": "ambos",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "train/938.png",
+   "dice": 0.088,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/95.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/968.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/972.png",
+   "dice": 0.033,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/976.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "train/984.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/988.png",
+   "dice": 0.291,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "train/99.png",
+   "dice": 0.0,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "val/106.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "val/125.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "val/129.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "val/135.png",
+   "dice": 0.028,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "val/137.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "val/152.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "val/154.png",
+   "dice": 0.288,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "val/172.png",
+   "dice": 0.0,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "val/175.png",
+   "dice": 0.182,
+   "clase": "ambos",
+   "imagen": [
+    "sharpness"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "val/178.png",
+   "dice": 0.216,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_contrast"
+   ],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta"
+   ]
+  },
+  {
+   "id": "val/198.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  },
+  {
+   "id": "val/25.png",
+   "dice": 0.175,
+   "clase": "probable problema de etiqueta",
+   "imagen": [],
+   "etiqueta": [
+    "ambos modelos coinciden con alta confianza fuera de la etiqueta",
+    "la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)"
+   ]
+  },
+  {
+   "id": "val/37.png",
+   "dice": 0.221,
+   "clase": "ambos",
+   "imagen": [
+    "vessel_frac"
+   ],
+   "etiqueta": [
+    "polígono en buena parte fuera del vaso"
+   ]
+  },
+  {
+   "id": "val/69.png",
+   "dice": 0.0,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "val/72.png",
+   "dice": 0.206,
+   "clase": "probable imagen difícil",
+   "imagen": [
+    "vessel_contrast",
+    "noise_sigma"
+   ],
+   "etiqueta": []
+  },
+  {
+   "id": "val/97.png",
+   "dice": 0.0,
+   "clase": "sin explicar",
+   "imagen": [],
+   "etiqueta": []
+  }
+ ]
+}

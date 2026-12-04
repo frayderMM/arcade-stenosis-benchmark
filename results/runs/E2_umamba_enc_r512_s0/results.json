@@ -1,0 +1,44 @@
+{
+ "config": {
+  "tag": "E2_umamba_enc",
+  "res": 512,
+  "seed": 0,
+  "epochs": 20,
+  "arch": "nnUNetTrainerUMambaEncP03",
+  "planner": "default",
+  "plans": "nnUNetPlans",
+  "framework": "nnunetv2",
+  "tta": "mirroring (default nnU-Net)"
+ },
+ "train_min": 162.1426306684812,
+ "gpu": "Tesla T4",
+ "n_val": 192,
+ "val_at512": {
+  "px_precision": 0.606325884468859,
+  "px_recall": 0.48394449654995286,
+  "px_f1": 0.538266617185896,
+  "px_iou": 0.36823857449956726,
+  "img_f1_mean": 0.4900780206674149,
+  "les_precision": 0.6204188481675392,
+  "les_recall": 0.6546961325966851,
+  "les_f1": 0.6370967741935484,
+  "fp_per_img": 0.7552083333333334,
+  "les_recall_small": 0.46710526315789475,
+  "les_recall_medium": 0.7053571428571429,
+  "les_recall_large": 0.8877551020408163
+ },
+ "val_post": {
+  "px_precision": 0.5984745529997563,
+  "px_recall": 0.4897782751369585,
+  "px_f1": 0.5386980427764326,
+  "px_iou": 0.36864252464284913,
+  "img_f1_mean": 0.4871592521372065,
+  "les_precision": 0.7716262975778547,
+  "les_recall": 0.6160220994475138,
+  "les_f1": 0.6850998463901691,
+  "fp_per_img": 0.34375,
+  "les_recall_small": 0.4276315789473684,
+  "les_recall_medium": 0.6785714285714286,
+  "les_recall_large": 0.8367346938775511
+ }
+}

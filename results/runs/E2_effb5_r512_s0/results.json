@@ -1,0 +1,63 @@
+{
+ "config": {
+  "res": 512,
+  "seed": 0,
+  "epochs": 60,
+  "bs": 8,
+  "lr": 0.0005,
+  "base": 32,
+  "pos_weight": 3.0,
+  "arch": "effb5",
+  "channels": "raw",
+  "hflip": true,
+  "ema": true,
+  "eval_every": 20,
+  "crop": 0,
+  "tag": "E2_effb5"
+ },
+ "n_params": 31215137,
+ "train_min": 61.27012378374736,
+ "gpu": "Tesla T4",
+ "peak_gb": 8.273484706878662,
+ "n_val": 192,
+ "n_val_dropped_dup": 8,
+ "val_at512": {
+  "px_precision": 0.648443525163737,
+  "px_recall": 0.6304837862690646,
+  "px_f1": 0.6393375530762112,
+  "px_iou": 0.4698722703207085,
+  "img_f1_mean": 0.6052060435341026,
+  "les_precision": 0.7131979695431472,
+  "les_recall": 0.7762430939226519,
+  "les_f1": 0.7433862433862434,
+  "fp_per_img": 0.5885416666666666,
+  "les_recall_small": 0.631578947368421,
+  "les_recall_medium": 0.8392857142857143,
+  "les_recall_large": 0.9285714285714286
+ },
+ "val_native": {
+  "px_precision": 0.648443525163737,
+  "px_recall": 0.6304837862690646,
+  "px_f1": 0.6393375530762112,
+  "px_iou": 0.4698722703207085,
+  "img_f1_mean": 0.6052060435341026,
+  "les_precision": 0.7131979695431472,
+  "les_recall": 0.7762430939226519,
+  "les_f1": 0.7433862433862434,
+  "fp_per_img": 0.5885416666666666
+ },
+ "val_post": {
+  "px_precision": 0.6473409118758778,
+  "px_recall": 0.6299357229505528,
+  "px_f1": 0.6385197289284399,
+  "px_iou": 0.4689893364564802,
+  "img_f1_mean": 0.60440446276796,
+  "les_precision": 0.8328173374613003,
+  "les_recall": 0.7430939226519337,
+  "les_f1": 0.7854014598540147,
+  "fp_per_img": 0.28125,
+  "les_recall_small": 0.5592105263157895,
+  "les_recall_medium": 0.8303571428571429,
+  "les_recall_large": 0.9285714285714286
+ }
+}

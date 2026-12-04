@@ -1,0 +1,43 @@
+{
+ "config": {
+  "res": 256,
+  "seed": 2,
+  "epochs": 50,
+  "bs": 8,
+  "lr": 0.001,
+  "base": 32,
+  "pos_weight": 10.0,
+  "eval_every": 10,
+  "tag": "E1_unet"
+ },
+ "n_params": 7762465,
+ "train_min": 7.736018387476603,
+ "gpu": "Tesla T4",
+ "n_val": 192,
+ "n_val_dropped_dup": 8,
+ "val_at512": {
+  "px_precision": 0.5600174981721393,
+  "px_recall": 0.625289797078983,
+  "px_f1": 0.5908564457431237,
+  "px_iou": 0.41930181205329137,
+  "img_f1_mean": 0.5411539528198795,
+  "les_precision": 0.5853131749460043,
+  "les_recall": 0.7486187845303868,
+  "les_f1": 0.656969696969697,
+  "fp_per_img": 1.0,
+  "les_recall_small": 0.5789473684210527,
+  "les_recall_medium": 0.8214285714285714,
+  "les_recall_large": 0.9285714285714286
+ },
+ "val_native": {
+  "px_precision": 0.5442761205684835,
+  "px_recall": 0.6370931273031665,
+  "px_f1": 0.5870384325546345,
+  "px_iou": 0.41546666666666665,
+  "img_f1_mean": 0.537098133754938,
+  "les_precision": 0.5669456066945606,
+  "les_recall": 0.7486187845303868,
+  "les_f1": 0.6452380952380953,
+  "fp_per_img": 1.078125
+ }
+}

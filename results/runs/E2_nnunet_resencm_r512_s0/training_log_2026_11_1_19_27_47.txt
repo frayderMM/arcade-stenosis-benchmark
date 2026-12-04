@@ -1,0 +1,572 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-11-01 19:27:53.269419: do_dummy_2d_data_aug: False 
+2026-11-01 19:27:53.272719: Using splits from existing split file: /kaggle/working/nnunet/v2/pre/Dataset501_ARCADE/splits_final.json 
+2026-11-01 19:27:53.273048: The split file contains 1 splits. 
+2026-11-01 19:27:53.273150: Desired fold for training: 0 
+2026-11-01 19:27:53.273293: This split has 1000 training and 192 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 2d
+ {'data_identifier': 'nnUNetPlans_2d', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 13, 'patch_size': [512, 512], 'median_image_size_in_voxels': [512.0, 512.0], 'spacing': [1.0, 1.0], 'normalization_schemes': ['ZScoreNormalization'], 'use_mask_for_norm': [False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 8, 'features_per_stage': [32, 64, 128, 256, 512, 512, 512, 512], 'conv_op': 'torch.nn.modules.conv.Conv2d', 'kernel_sizes': [[3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3]], 'strides': [[1, 1], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm2d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': True} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset501_ARCADE', 'plans_name': 'nnUNetResEncUNetMPlans', 'original_median_spacing_after_transp': [999.0, 1.0, 1.0], 'original_median_shape_after_transp': [1, 512, 512], 'image_reader_writer': 'NaturalImage2DIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncM', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 255.0, 'mean': 117.97808474326216, 'median': 119.0, 'min': 0.0, 'percentile_00_5': 40.0, 'percentile_99_5': 203.0, 'std': 33.466745372447306}}} 
+ 
+2026-11-01 19:27:54.660045: Unable to plot network architecture: 
+2026-11-01 19:27:54.660271: No module named 'hiddenlayer' 
+2026-11-01 19:27:54.699307:  
+2026-11-01 19:27:54.699582: Epoch 0 
+2026-11-01 19:27:54.699850: Current learning rate: 0.01 
+2026-11-01 19:34:24.265534: train_loss 0.0991 
+2026-11-01 19:34:24.266086: val_loss 0.0176 
+2026-11-01 19:34:24.266426: Pseudo dice [np.float32(0.0)] 
+2026-11-01 19:34:24.266631: Epoch time: 389.58 s 
+2026-11-01 19:34:24.266778: Yayy! New best EMA pseudo Dice: 0.0 
+2026-11-01 19:34:27.100376:  
+2026-11-01 19:34:27.100807: Epoch 1 
+2026-11-01 19:34:27.101057: Current learning rate: 0.00955 
+2026-11-01 19:39:54.544402: train_loss -0.0502 
+2026-11-01 19:39:54.545109: val_loss -0.1258 
+2026-11-01 19:39:54.545486: Pseudo dice [np.float32(1e-04)] 
+2026-11-01 19:39:54.545798: Epoch time: 327.45 s 
+2026-11-01 19:39:54.546083: Yayy! New best EMA pseudo Dice: 0.0 
+2026-11-01 19:39:57.832748:  
+2026-11-01 19:39:57.833053: Epoch 2 
+2026-11-01 19:39:57.833288: Current learning rate: 0.0091 
+2026-11-01 19:45:28.033318: train_loss -0.2188 
+2026-11-01 19:45:28.033890: val_loss -0.2269 
+2026-11-01 19:45:28.034139: Pseudo dice [np.float32(0.3013)] 
+2026-11-01 19:45:28.034549: Epoch time: 330.21 s 
+2026-11-01 19:45:28.034865: Yayy! New best EMA pseudo Dice: 0.03009999915957451 
+2026-11-01 19:45:31.398801:  
+2026-11-01 19:45:31.399156: Epoch 3 
+2026-11-01 19:45:31.399366: Current learning rate: 0.00864 
+2026-11-01 19:51:02.271894: train_loss -0.2878 
+2026-11-01 19:51:02.272565: val_loss -0.3066 
+2026-11-01 19:51:02.272828: Pseudo dice [np.float32(0.3792)] 
+2026-11-01 19:51:02.273021: Epoch time: 330.88 s 
+2026-11-01 19:51:02.273272: Yayy! New best EMA pseudo Dice: 0.06499999761581421 
+2026-11-01 19:51:05.730098:  
+2026-11-01 19:51:05.730478: Epoch 4 
+2026-11-01 19:51:05.730630: Current learning rate: 0.00818 
+2026-11-01 19:56:36.699891: train_loss -0.3276 
+2026-11-01 19:56:36.700409: val_loss -0.3249 
+2026-11-01 19:56:36.700584: Pseudo dice [np.float32(0.3926)] 
+2026-11-01 19:56:36.700744: Epoch time: 330.98 s 
+2026-11-01 19:56:36.700871: Yayy! New best EMA pseudo Dice: 0.09780000150203705 
+2026-11-01 19:56:40.114957:  
+2026-11-01 19:56:40.115388: Epoch 5 
+2026-11-01 19:56:40.115551: Current learning rate: 0.00772 
+2026-11-01 20:02:11.190036: train_loss -0.348 
+2026-11-01 20:02:11.190626: val_loss -0.3949 
+2026-11-01 20:02:11.190891: Pseudo dice [np.float32(0.4574)] 
+2026-11-01 20:02:11.191321: Epoch time: 331.08 s 
+2026-11-01 20:02:11.191604: Yayy! New best EMA pseudo Dice: 0.13369999825954437 
+2026-11-01 20:02:14.478086:  
+2026-11-01 20:02:14.478427: Epoch 6 
+2026-11-01 20:02:14.478717: Current learning rate: 0.00725 
+2026-11-01 20:07:45.536916: train_loss -0.3836 
+2026-11-01 20:07:45.537569: val_loss -0.4106 
+2026-11-01 20:07:45.537919: Pseudo dice [np.float32(0.4708)] 
+2026-11-01 20:07:45.538520: Epoch time: 331.06 s 
+2026-11-01 20:07:45.538749: Yayy! New best EMA pseudo Dice: 0.16750000417232513 
+2026-11-01 20:07:48.901359:  
+2026-11-01 20:07:48.901906: Epoch 7 
+2026-11-01 20:07:48.902160: Current learning rate: 0.00679 
+2026-11-01 20:13:20.493529: train_loss -0.4154 
+2026-11-01 20:13:20.494225: val_loss -0.4214 
+2026-11-01 20:13:20.494499: Pseudo dice [np.float32(0.4829)] 
+2026-11-01 20:13:20.494788: Epoch time: 331.6 s 
+2026-11-01 20:13:20.495020: Yayy! New best EMA pseudo Dice: 0.19900000095367432 
+2026-11-01 20:13:24.510557:  
+2026-11-01 20:13:24.510831: Epoch 8 
+2026-11-01 20:13:24.511102: Current learning rate: 0.00631 
+2026-11-01 20:18:56.480964: train_loss -0.4352 
+2026-11-01 20:18:56.481708: val_loss -0.4354 
+2026-11-01 20:18:56.482013: Pseudo dice [np.float32(0.4976)] 
+2026-11-01 20:18:56.482306: Epoch time: 331.98 s 
+2026-11-01 20:18:56.482529: Yayy! New best EMA pseudo Dice: 0.2289000004529953 
+2026-11-01 20:19:00.097643:  
+2026-11-01 20:19:00.098033: Epoch 9 
+2026-11-01 20:19:00.098256: Current learning rate: 0.00584 
+2026-11-01 20:24:32.050410: train_loss -0.4487 
+2026-11-01 20:24:32.051052: val_loss -0.4543 
+2026-11-01 20:24:32.051308: Pseudo dice [np.float32(0.5104)] 
+2026-11-01 20:24:32.051553: Epoch time: 331.96 s 
+2026-11-01 20:24:32.051694: Yayy! New best EMA pseudo Dice: 0.25699999928474426 
+2026-11-01 20:24:35.419473:  
+2026-11-01 20:24:35.419863: Epoch 10 
+2026-11-01 20:24:35.420130: Current learning rate: 0.00536 
+2026-11-01 20:30:14.280592: train_loss -0.4819 
+2026-11-01 20:30:14.284960: val_loss -0.4586 
+2026-11-01 20:30:14.285336: Pseudo dice [np.float32(0.517)] 
+2026-11-01 20:30:14.285738: Epoch time: 338.87 s 
+2026-11-01 20:30:14.286015: Yayy! New best EMA pseudo Dice: 0.28299999237060547 
+2026-11-01 20:30:18.002367:  
+2026-11-01 20:30:18.002635: Epoch 11 
+2026-11-01 20:30:18.002818: Current learning rate: 0.00487 
+2026-11-01 20:35:58.988522: train_loss -0.5036 
+2026-11-01 20:35:58.989156: val_loss -0.4777 
+2026-11-01 20:35:58.989387: Pseudo dice [np.float32(0.5335)] 
+2026-11-01 20:35:58.989557: Epoch time: 340.99 s 
+2026-11-01 20:35:58.989682: Yayy! New best EMA pseudo Dice: 0.30809998512268066 
+2026-11-01 20:36:01.747423:  
+2026-11-01 20:36:01.747776: Epoch 12 
+2026-11-01 20:36:01.748100: Current learning rate: 0.00438 
+2026-11-01 20:41:42.650471: train_loss -0.537 
+2026-11-01 20:41:42.650882: val_loss -0.4992 
+2026-11-01 20:41:42.651081: Pseudo dice [np.float32(0.5549)] 
+2026-11-01 20:41:42.651455: Epoch time: 340.91 s 
+2026-11-01 20:41:42.651636: Yayy! New best EMA pseudo Dice: 0.3327000141143799 
+2026-11-01 20:41:45.442621:  
+2026-11-01 20:41:45.442937: Epoch 13 
+2026-11-01 20:41:45.443119: Current learning rate: 0.00389 
+2026-11-01 20:47:25.913758: train_loss -0.557 
+2026-11-01 20:47:25.914337: val_loss -0.5259 
+2026-11-01 20:47:25.914560: Pseudo dice [np.float32(0.5767)] 
+2026-11-01 20:47:25.914741: Epoch time: 340.48 s 
+2026-11-01 20:47:25.914887: Yayy! New best EMA pseudo Dice: 0.3571000099182129 
+2026-11-01 20:47:28.695794:  
+2026-11-01 20:47:28.696372: Epoch 14 
+2026-11-01 20:47:28.696574: Current learning rate: 0.00338 
+2026-11-01 20:53:09.392506: train_loss -0.5654 
+2026-11-01 20:53:09.392938: val_loss -0.5 
+2026-11-01 20:53:09.393312: Pseudo dice [np.float32(0.5496)] 
+2026-11-01 20:53:09.393498: Epoch time: 340.7 s 
+2026-11-01 20:53:09.393625: Yayy! New best EMA pseudo Dice: 0.3763999938964844 
+2026-11-01 20:53:12.144467:  
+2026-11-01 20:53:12.144838: Epoch 15 
+2026-11-01 20:53:12.145004: Current learning rate: 0.00287 
+2026-11-01 20:58:52.877990: train_loss -0.5967 
+2026-11-01 20:58:52.878461: val_loss -0.5321 
+2026-11-01 20:58:52.878615: Pseudo dice [np.float32(0.58)] 
+2026-11-01 20:58:52.878743: Epoch time: 340.74 s 
+2026-11-01 20:58:52.878843: Yayy! New best EMA pseudo Dice: 0.3968000113964081 
+2026-11-01 20:58:55.628923:  
+2026-11-01 20:58:55.629244: Epoch 16 
+2026-11-01 20:58:55.629425: Current learning rate: 0.00235 
+2026-11-01 21:04:37.222052: train_loss -0.605 
+2026-11-01 21:04:37.222688: val_loss -0.5173 
+2026-11-01 21:04:37.222852: Pseudo dice [np.float32(0.5686)] 
+2026-11-01 21:04:37.222989: Epoch time: 341.6 s 
+2026-11-01 21:04:37.223141: Yayy! New best EMA pseudo Dice: 0.4138999879360199 
+2026-11-01 21:04:40.061157:  
+2026-11-01 21:04:40.061648: Epoch 17 
+2026-11-01 21:04:40.061850: Current learning rate: 0.00181 
+2026-11-01 21:10:21.150378: train_loss -0.6228 
+2026-11-01 21:10:21.150841: val_loss -0.5453 
+2026-11-01 21:10:21.151105: Pseudo dice [np.float32(0.5955)] 
+2026-11-01 21:10:21.151347: Epoch time: 341.09 s 
+2026-11-01 21:10:21.151521: Yayy! New best EMA pseudo Dice: 0.43209999799728394 
+2026-11-01 21:10:23.909608:  
+2026-11-01 21:10:23.910152: Epoch 18 
+2026-11-01 21:10:23.910400: Current learning rate: 0.00126 
+2026-11-01 21:16:05.186991: train_loss -0.6477 
+2026-11-01 21:16:05.187609: val_loss -0.5474 
+2026-11-01 21:16:05.187768: Pseudo dice [np.float32(0.5975)] 
+2026-11-01 21:16:05.187950: Epoch time: 341.28 s 
+2026-11-01 21:16:05.188076: Yayy! New best EMA pseudo Dice: 0.44859999418258667 
+2026-11-01 21:16:08.132875:  
+2026-11-01 21:16:08.133363: Epoch 19 
+2026-11-01 21:16:08.133526: Current learning rate: 0.00067 
+2026-11-01 21:21:49.327905: train_loss -0.6639 
+2026-11-01 21:21:49.328459: val_loss -0.5331 
+2026-11-01 21:21:49.328723: Pseudo dice [np.float32(0.5833)] 
+2026-11-01 21:21:49.328944: Epoch time: 341.2 s 
+2026-11-01 21:21:49.329094: Yayy! New best EMA pseudo Dice: 0.46209999918937683 
+2026-11-01 21:21:53.856789: Training done. 
+2026-11-01 21:21:53.900754: Using splits from existing split file: /kaggle/working/nnunet/v2/pre/Dataset501_ARCADE/splits_final.json 
+2026-11-01 21:21:53.901402: The split file contains 1 splits. 
+2026-11-01 21:21:53.901595: Desired fold for training: 0 
+2026-11-01 21:21:53.901748: This split has 1000 training and 192 validation cases. 
+2026-11-01 21:21:53.916540: predicting val_1.png 
+2026-11-01 21:21:53.926947: val_1.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:21:57.013659: predicting val_10.png 
+2026-11-01 21:21:57.022072: val_10.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:21:57.623259: predicting val_100.png 
+2026-11-01 21:21:57.629258: val_100.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:21:58.339615: predicting val_101.png 
+2026-11-01 21:21:58.352244: val_101.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:21:58.935699: predicting val_102.png 
+2026-11-01 21:21:58.939352: val_102.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:21:59.452168: predicting val_103.png 
+2026-11-01 21:21:59.461861: val_103.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:00.027202: predicting val_104.png 
+2026-11-01 21:22:00.033998: val_104.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:00.644074: predicting val_105.png 
+2026-11-01 21:22:00.650815: val_105.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:01.279341: predicting val_106.png 
+2026-11-01 21:22:01.289323: val_106.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:01.881837: predicting val_107.png 
+2026-11-01 21:22:01.889146: val_107.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:12.833415: predicting val_108.png 
+2026-11-01 21:22:12.838590: val_108.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:13.509424: predicting val_109.png 
+2026-11-01 21:22:13.518743: val_109.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:13.860181: predicting val_110.png 
+2026-11-01 21:22:13.862130: val_110.png, shape torch.Size([1, 1, 336, 336]), rank 0 
+2026-11-01 21:22:14.057297: predicting val_111.png 
+2026-11-01 21:22:14.059472: val_111.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:14.255637: predicting val_112.png 
+2026-11-01 21:22:14.257769: val_112.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:14.441926: predicting val_113.png 
+2026-11-01 21:22:14.444952: val_113.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:14.644882: predicting val_114.png 
+2026-11-01 21:22:14.647384: val_114.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:14.871277: predicting val_115.png 
+2026-11-01 21:22:14.873741: val_115.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:15.093417: predicting val_116.png 
+2026-11-01 21:22:15.096403: val_116.png, shape torch.Size([1, 1, 480, 448]), rank 0 
+2026-11-01 21:22:15.312403: predicting val_117.png 
+2026-11-01 21:22:15.315008: val_117.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:15.536047: predicting val_118.png 
+2026-11-01 21:22:15.538705: val_118.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:15.723555: predicting val_119.png 
+2026-11-01 21:22:15.726568: val_119.png, shape torch.Size([1, 1, 496, 512]), rank 0 
+2026-11-01 21:22:15.919054: predicting val_12.png 
+2026-11-01 21:22:15.921722: val_12.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:16.115310: predicting val_120.png 
+2026-11-01 21:22:16.117758: val_120.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:16.309460: predicting val_121.png 
+2026-11-01 21:22:16.312470: val_121.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:16.498482: predicting val_122.png 
+2026-11-01 21:22:16.501455: val_122.png, shape torch.Size([1, 1, 448, 512]), rank 0 
+2026-11-01 21:22:16.692213: predicting val_123.png 
+2026-11-01 21:22:16.695164: val_123.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:16.890485: predicting val_124.png 
+2026-11-01 21:22:16.893617: val_124.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:17.078527: predicting val_125.png 
+2026-11-01 21:22:17.081470: val_125.png, shape torch.Size([1, 1, 496, 512]), rank 0 
+2026-11-01 21:22:17.266582: predicting val_126.png 
+2026-11-01 21:22:17.269658: val_126.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:17.459281: predicting val_127.png 
+2026-11-01 21:22:17.462148: val_127.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:17.663290: predicting val_128.png 
+2026-11-01 21:22:17.665558: val_128.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:17.848593: predicting val_129.png 
+2026-11-01 21:22:17.849983: val_129.png, shape torch.Size([1, 1, 360, 408]), rank 0 
+2026-11-01 21:22:18.035670: predicting val_13.png 
+2026-11-01 21:22:18.037833: val_13.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:18.217760: predicting val_130.png 
+2026-11-01 21:22:18.219959: val_130.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:18.409305: predicting val_131.png 
+2026-11-01 21:22:18.411768: val_131.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:18.598049: predicting val_132.png 
+2026-11-01 21:22:18.600725: val_132.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:18.787721: predicting val_133.png 
+2026-11-01 21:22:18.789818: val_133.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:18.972076: predicting val_134.png 
+2026-11-01 21:22:18.973894: val_134.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:19.154494: predicting val_135.png 
+2026-11-01 21:22:19.157069: val_135.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:19.337760: predicting val_136.png 
+2026-11-01 21:22:19.340080: val_136.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:19.524961: predicting val_137.png 
+2026-11-01 21:22:19.527361: val_137.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:19.715092: predicting val_138.png 
+2026-11-01 21:22:19.717769: val_138.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:19.903842: predicting val_139.png 
+2026-11-01 21:22:19.906463: val_139.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:20.094947: predicting val_14.png 
+2026-11-01 21:22:20.097356: val_14.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:20.287253: predicting val_140.png 
+2026-11-01 21:22:20.290362: val_140.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:20.477823: predicting val_141.png 
+2026-11-01 21:22:20.480123: val_141.png, shape torch.Size([1, 1, 496, 512]), rank 0 
+2026-11-01 21:22:20.671292: predicting val_142.png 
+2026-11-01 21:22:20.674536: val_142.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:20.864319: predicting val_143.png 
+2026-11-01 21:22:20.866897: val_143.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:21.057446: predicting val_144.png 
+2026-11-01 21:22:21.059264: val_144.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:21.243117: predicting val_145.png 
+2026-11-01 21:22:21.245468: val_145.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:21.435793: predicting val_146.png 
+2026-11-01 21:22:21.437912: val_146.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:21.627556: predicting val_147.png 
+2026-11-01 21:22:21.629736: val_147.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:21.811151: predicting val_148.png 
+2026-11-01 21:22:21.813947: val_148.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:22.002275: predicting val_149.png 
+2026-11-01 21:22:22.004337: val_149.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:22.193005: predicting val_15.png 
+2026-11-01 21:22:22.195733: val_15.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:22.382748: predicting val_150.png 
+2026-11-01 21:22:22.385355: val_150.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:22.578288: predicting val_151.png 
+2026-11-01 21:22:22.580420: val_151.png, shape torch.Size([1, 1, 464, 472]), rank 0 
+2026-11-01 21:22:22.765361: predicting val_152.png 
+2026-11-01 21:22:22.768040: val_152.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:22.961165: predicting val_153.png 
+2026-11-01 21:22:22.963433: val_153.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:23.148099: predicting val_154.png 
+2026-11-01 21:22:23.150378: val_154.png, shape torch.Size([1, 1, 488, 512]), rank 0 
+2026-11-01 21:22:23.332764: predicting val_156.png 
+2026-11-01 21:22:23.335323: val_156.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:23.531563: predicting val_157.png 
+2026-11-01 21:22:23.534050: val_157.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:23.718448: predicting val_158.png 
+2026-11-01 21:22:23.720855: val_158.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:23.916437: predicting val_159.png 
+2026-11-01 21:22:23.918587: val_159.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:24.108735: predicting val_16.png 
+2026-11-01 21:22:24.110728: val_16.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:24.292482: predicting val_160.png 
+2026-11-01 21:22:24.294928: val_160.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:24.476633: predicting val_161.png 
+2026-11-01 21:22:24.479050: val_161.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:24.663280: predicting val_162.png 
+2026-11-01 21:22:24.665822: val_162.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:24.855436: predicting val_163.png 
+2026-11-01 21:22:24.858170: val_163.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:25.043307: predicting val_164.png 
+2026-11-01 21:22:25.046111: val_164.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:25.232663: predicting val_165.png 
+2026-11-01 21:22:25.235158: val_165.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:25.419719: predicting val_166.png 
+2026-11-01 21:22:25.422522: val_166.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:25.605827: predicting val_167.png 
+2026-11-01 21:22:25.608667: val_167.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:25.793099: predicting val_168.png 
+2026-11-01 21:22:25.795898: val_168.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:25.982806: predicting val_169.png 
+2026-11-01 21:22:25.985699: val_169.png, shape torch.Size([1, 1, 432, 512]), rank 0 
+2026-11-01 21:22:26.171416: predicting val_17.png 
+2026-11-01 21:22:26.174305: val_17.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:26.357432: predicting val_170.png 
+2026-11-01 21:22:26.360066: val_170.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:26.556793: predicting val_171.png 
+2026-11-01 21:22:26.559677: val_171.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:26.753718: predicting val_172.png 
+2026-11-01 21:22:26.757134: val_172.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:26.976713: predicting val_173.png 
+2026-11-01 21:22:26.979130: val_173.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:27.169787: predicting val_174.png 
+2026-11-01 21:22:27.172026: val_174.png, shape torch.Size([1, 1, 480, 512]), rank 0 
+2026-11-01 21:22:27.351957: predicting val_175.png 
+2026-11-01 21:22:27.353963: val_175.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:27.531535: predicting val_176.png 
+2026-11-01 21:22:27.533624: val_176.png, shape torch.Size([1, 1, 496, 512]), rank 0 
+2026-11-01 21:22:27.717132: predicting val_177.png 
+2026-11-01 21:22:27.719063: val_177.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:27.901667: predicting val_178.png 
+2026-11-01 21:22:27.903684: val_178.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:28.095702: predicting val_179.png 
+2026-11-01 21:22:28.097645: val_179.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:28.284964: predicting val_18.png 
+2026-11-01 21:22:28.286628: val_18.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:28.469915: predicting val_181.png 
+2026-11-01 21:22:28.472855: val_181.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:28.659752: predicting val_182.png 
+2026-11-01 21:22:28.662724: val_182.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:28.850306: predicting val_183.png 
+2026-11-01 21:22:28.853156: val_183.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:29.036893: predicting val_184.png 
+2026-11-01 21:22:29.039720: val_184.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:29.223972: predicting val_185.png 
+2026-11-01 21:22:29.225926: val_185.png, shape torch.Size([1, 1, 496, 512]), rank 0 
+2026-11-01 21:22:29.420552: predicting val_186.png 
+2026-11-01 21:22:29.422997: val_186.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:29.607396: predicting val_187.png 
+2026-11-01 21:22:29.609534: val_187.png, shape torch.Size([1, 1, 448, 464]), rank 0 
+2026-11-01 21:22:29.803418: predicting val_188.png 
+2026-11-01 21:22:29.806041: val_188.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:29.988389: predicting val_189.png 
+2026-11-01 21:22:29.991111: val_189.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:30.158630: predicting val_19.png 
+2026-11-01 21:22:30.160736: val_19.png, shape torch.Size([1, 1, 488, 496]), rank 0 
+2026-11-01 21:22:30.351757: predicting val_190.png 
+2026-11-01 21:22:30.353873: val_190.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:30.542661: predicting val_191.png 
+2026-11-01 21:22:30.544857: val_191.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:30.733101: predicting val_192.png 
+2026-11-01 21:22:30.734850: val_192.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:30.924286: predicting val_193.png 
+2026-11-01 21:22:30.926374: val_193.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:31.110440: predicting val_194.png 
+2026-11-01 21:22:31.112781: val_194.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:31.302937: predicting val_195.png 
+2026-11-01 21:22:31.305057: val_195.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:31.489468: predicting val_196.png 
+2026-11-01 21:22:31.492109: val_196.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:31.676045: predicting val_197.png 
+2026-11-01 21:22:31.677623: val_197.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:31.869498: predicting val_198.png 
+2026-11-01 21:22:31.871781: val_198.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:32.061512: predicting val_199.png 
+2026-11-01 21:22:32.063479: val_199.png, shape torch.Size([1, 1, 368, 408]), rank 0 
+2026-11-01 21:22:32.249256: predicting val_2.png 
+2026-11-01 21:22:32.251690: val_2.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:32.438828: predicting val_20.png 
+2026-11-01 21:22:32.441262: val_20.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:32.627322: predicting val_200.png 
+2026-11-01 21:22:32.629865: val_200.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:32.812950: predicting val_21.png 
+2026-11-01 21:22:32.815337: val_21.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:33.001061: predicting val_22.png 
+2026-11-01 21:22:33.003566: val_22.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:33.190250: predicting val_23.png 
+2026-11-01 21:22:33.192806: val_23.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:33.380997: predicting val_24.png 
+2026-11-01 21:22:33.383626: val_24.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:33.570243: predicting val_25.png 
+2026-11-01 21:22:33.572746: val_25.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:33.761820: predicting val_26.png 
+2026-11-01 21:22:33.764434: val_26.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:33.949474: predicting val_27.png 
+2026-11-01 21:22:33.950996: val_27.png, shape torch.Size([1, 1, 504, 512]), rank 0 
+2026-11-01 21:22:34.144525: predicting val_28.png 
+2026-11-01 21:22:34.146967: val_28.png, shape torch.Size([1, 1, 328, 504]), rank 0 
+2026-11-01 21:22:34.333048: predicting val_29.png 
+2026-11-01 21:22:34.335683: val_29.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:34.524016: predicting val_3.png 
+2026-11-01 21:22:34.526726: val_3.png, shape torch.Size([1, 1, 512, 496]), rank 0 
+2026-11-01 21:22:34.714888: predicting val_30.png 
+2026-11-01 21:22:34.717489: val_30.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:34.902292: predicting val_31.png 
+2026-11-01 21:22:34.905381: val_31.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:35.095247: predicting val_32.png 
+2026-11-01 21:22:35.097586: val_32.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:35.284383: predicting val_33.png 
+2026-11-01 21:22:35.286544: val_33.png, shape torch.Size([1, 1, 480, 512]), rank 0 
+2026-11-01 21:22:35.474410: predicting val_34.png 
+2026-11-01 21:22:35.476719: val_34.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:35.665133: predicting val_35.png 
+2026-11-01 21:22:35.667229: val_35.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:35.853307: predicting val_36.png 
+2026-11-01 21:22:35.855284: val_36.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:36.040667: predicting val_37.png 
+2026-11-01 21:22:36.043103: val_37.png, shape torch.Size([1, 1, 448, 464]), rank 0 
+2026-11-01 21:22:36.231885: predicting val_38.png 
+2026-11-01 21:22:36.234091: val_38.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:36.423990: predicting val_39.png 
+2026-11-01 21:22:36.426378: val_39.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:36.614455: predicting val_4.png 
+2026-11-01 21:22:36.616679: val_4.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:36.806722: predicting val_40.png 
+2026-11-01 21:22:36.809988: val_40.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:37.008024: predicting val_41.png 
+2026-11-01 21:22:37.010109: val_41.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:37.203858: predicting val_42.png 
+2026-11-01 21:22:37.205844: val_42.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:37.392977: predicting val_43.png 
+2026-11-01 21:22:37.394904: val_43.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:37.590018: predicting val_44.png 
+2026-11-01 21:22:37.592473: val_44.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:37.785939: predicting val_45.png 
+2026-11-01 21:22:37.788155: val_45.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:37.977267: predicting val_46.png 
+2026-11-01 21:22:37.979599: val_46.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:38.173961: predicting val_47.png 
+2026-11-01 21:22:38.176222: val_47.png, shape torch.Size([1, 1, 480, 512]), rank 0 
+2026-11-01 21:22:38.364888: predicting val_48.png 
+2026-11-01 21:22:38.367814: val_48.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:38.563077: predicting val_49.png 
+2026-11-01 21:22:38.565408: val_49.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:38.752833: predicting val_5.png 
+2026-11-01 21:22:38.755147: val_5.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:38.951528: predicting val_51.png 
+2026-11-01 21:22:38.953546: val_51.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:39.140013: predicting val_52.png 
+2026-11-01 21:22:39.142136: val_52.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:39.335974: predicting val_53.png 
+2026-11-01 21:22:39.338485: val_53.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:39.527064: predicting val_54.png 
+2026-11-01 21:22:39.529188: val_54.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:39.724575: predicting val_55.png 
+2026-11-01 21:22:39.727504: val_55.png, shape torch.Size([1, 1, 496, 496]), rank 0 
+2026-11-01 21:22:39.917505: predicting val_56.png 
+2026-11-01 21:22:39.919978: val_56.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:40.108869: predicting val_59.png 
+2026-11-01 21:22:40.111311: val_59.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:40.307334: predicting val_6.png 
+2026-11-01 21:22:40.310003: val_6.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:40.498283: predicting val_60.png 
+2026-11-01 21:22:40.501126: val_60.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:40.691927: predicting val_61.png 
+2026-11-01 21:22:40.694952: val_61.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:40.881890: predicting val_62.png 
+2026-11-01 21:22:40.884549: val_62.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:41.075634: predicting val_63.png 
+2026-11-01 21:22:41.078077: val_63.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:41.265093: predicting val_64.png 
+2026-11-01 21:22:41.267757: val_64.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:41.463074: predicting val_65.png 
+2026-11-01 21:22:41.465933: val_65.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:41.651932: predicting val_66.png 
+2026-11-01 21:22:41.654694: val_66.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:41.845765: predicting val_67.png 
+2026-11-01 21:22:41.848387: val_67.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:42.036050: predicting val_68.png 
+2026-11-01 21:22:42.038378: val_68.png, shape torch.Size([1, 1, 464, 512]), rank 0 
+2026-11-01 21:22:42.226674: predicting val_69.png 
+2026-11-01 21:22:42.229257: val_69.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:42.416617: predicting val_7.png 
+2026-11-01 21:22:42.419010: val_7.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:42.606597: predicting val_70.png 
+2026-11-01 21:22:42.609124: val_70.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:42.799722: predicting val_71.png 
+2026-11-01 21:22:42.802642: val_71.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:42.996041: predicting val_72.png 
+2026-11-01 21:22:42.998467: val_72.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:43.189498: predicting val_73.png 
+2026-11-01 21:22:43.191887: val_73.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:43.389044: predicting val_74.png 
+2026-11-01 21:22:43.391371: val_74.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:43.589127: predicting val_75.png 
+2026-11-01 21:22:43.592300: val_75.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:43.782222: predicting val_76.png 
+2026-11-01 21:22:43.785375: val_76.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:43.978937: predicting val_77.png 
+2026-11-01 21:22:43.981614: val_77.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:44.174513: predicting val_78.png 
+2026-11-01 21:22:44.176931: val_78.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:44.364119: predicting val_79.png 
+2026-11-01 21:22:44.366689: val_79.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:44.555654: predicting val_8.png 
+2026-11-01 21:22:44.558294: val_8.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:44.746946: predicting val_80.png 
+2026-11-01 21:22:44.749416: val_80.png, shape torch.Size([1, 1, 456, 512]), rank 0 
+2026-11-01 21:22:44.934997: predicting val_81.png 
+2026-11-01 21:22:44.937681: val_81.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:45.127830: predicting val_82.png 
+2026-11-01 21:22:45.130379: val_82.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:45.319730: predicting val_83.png 
+2026-11-01 21:22:45.321762: val_83.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:45.517054: predicting val_84.png 
+2026-11-01 21:22:45.519353: val_84.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:45.711229: predicting val_85.png 
+2026-11-01 21:22:45.712842: val_85.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:45.902990: predicting val_86.png 
+2026-11-01 21:22:45.905332: val_86.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:46.094898: predicting val_87.png 
+2026-11-01 21:22:46.097671: val_87.png, shape torch.Size([1, 1, 512, 496]), rank 0 
+2026-11-01 21:22:46.287338: predicting val_88.png 
+2026-11-01 21:22:46.289726: val_88.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:46.481227: predicting val_89.png 
+2026-11-01 21:22:46.483677: val_89.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:46.672248: predicting val_9.png 
+2026-11-01 21:22:46.674407: val_9.png, shape torch.Size([1, 1, 384, 496]), rank 0 
+2026-11-01 21:22:46.869851: predicting val_90.png 
+2026-11-01 21:22:46.872276: val_90.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:47.058181: predicting val_91.png 
+2026-11-01 21:22:47.060483: val_91.png, shape torch.Size([1, 1, 480, 464]), rank 0 
+2026-11-01 21:22:47.253359: predicting val_93.png 
+2026-11-01 21:22:47.255489: val_93.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:47.442950: predicting val_94.png 
+2026-11-01 21:22:47.445243: val_94.png, shape torch.Size([1, 1, 512, 456]), rank 0 
+2026-11-01 21:22:47.641884: predicting val_95.png 
+2026-11-01 21:22:47.644199: val_95.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:47.829816: predicting val_97.png 
+2026-11-01 21:22:47.831826: val_97.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:22:48.024797: predicting val_98.png 
+2026-11-01 21:22:48.026690: val_98.png, shape torch.Size([1, 1, 496, 512]), rank 0 
+2026-11-01 21:22:48.213297: predicting val_99.png 
+2026-11-01 21:22:48.215495: val_99.png, shape torch.Size([1, 1, 512, 512]), rank 0 
+2026-11-01 21:23:07.221762: Validation complete 
+2026-11-01 21:23:07.221933: Mean Validation Dice:  0.5321772740235077 

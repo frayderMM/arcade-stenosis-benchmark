@@ -1,0 +1,68 @@
+action,image,detail,area
+inconsistent_not_propagated,train/24.png,par train/24.png~train/721.png pHash 8 MAD 16.0 ECC 0.920,0
+inconsistent_not_propagated,train/181.png,par train/27.png~train/181.png pHash 8 MAD 16.2 ECC 0.962,0
+inconsistent_not_propagated,train/27.png,par train/27.png~train/181.png pHash 8 MAD 16.2 ECC 0.962,0
+union_identical,train/86.png,"unión con train/916.png (md5 igual=True, MAD=0.00)",1198
+union_identical,train/916.png,"unión con train/86.png (md5 igual=True, MAD=0.00)",3289
+inconsistent_not_propagated,train/152.png,par train/90.png~train/152.png pHash 8 MAD 19.0 ECC 0.965,0
+inconsistent_not_propagated,train/90.png,par train/90.png~train/152.png pHash 8 MAD 19.0 ECC 0.965,0
+propagated,train/126.png,desde val/180.png (ECC 0.992),1759
+propagated,train/126.png,desde val/180.png (ECC 0.992),771
+union_identical,train/148.png,"unión con train/799.png (md5 igual=True, MAD=0.00)",165
+union_identical,train/799.png,"unión con train/148.png (md5 igual=True, MAD=0.00)",127
+inconsistent_not_propagated,train/266.png,par train/152.png~train/266.png pHash 8 MAD 15.2 ECC 0.973,0
+inconsistent_not_propagated,train/152.png,par train/152.png~train/266.png pHash 8 MAD 15.2 ECC 0.973,0
+inconsistent_not_propagated,train/712.png,par train/152.png~train/712.png pHash 8 MAD 29.6 ECC 0.967,0
+inconsistent_not_propagated,train/152.png,par train/152.png~train/712.png pHash 8 MAD 29.6 ECC 0.967,0
+inconsistent_not_propagated,train/917.png,par train/152.png~train/917.png pHash 8 MAD 24.1 ECC 0.969,0
+inconsistent_not_propagated,train/152.png,par train/152.png~train/917.png pHash 8 MAD 24.1 ECC 0.969,0
+inconsistent_not_propagated,train/152.png,par train/152.png~train/917.png pHash 8 MAD 24.1 ECC 0.969,0
+inconsistent_not_propagated,val/187.png,par train/152.png~val/187.png pHash 8 MAD 22.1 ECC 0.962,0
+inconsistent_not_propagated,train/152.png,par train/152.png~val/187.png pHash 8 MAD 22.1 ECC 0.962,0
+inconsistent_not_propagated,train/152.png,par train/152.png~val/187.png pHash 8 MAD 22.1 ECC 0.962,0
+inconsistent_not_propagated,train/760.png,par train/170.png~train/760.png pHash 8 MAD 28.9 ECC 0.913,0
+inconsistent_not_propagated,train/170.png,par train/170.png~train/760.png pHash 8 MAD 28.9 ECC 0.913,0
+propagation_rejected,train/286.png,"desde train/210.png (fuera de vaso, muy pequeña o junto a una lesión existente)",2001
+propagated,train/210.png,desde train/286.png (ECC 0.994),428
+propagation_rejected,train/210.png,"desde train/286.png (fuera de vaso, muy pequeña o junto a una lesión existente)",615
+union_identical,train/218.png,"unión con val/58.png (md5 igual=True, MAD=0.00)",2243
+inconsistent_not_propagated,train/850.png,par train/221.png~train/850.png pHash 8 MAD 22.0 ECC 0.970,0
+inconsistent_not_propagated,train/221.png,par train/221.png~train/850.png pHash 8 MAD 22.0 ECC 0.970,0
+inconsistent_not_propagated,train/757.png,par train/266.png~train/757.png pHash 8 MAD 40.5 ECC 0.903,0
+inconsistent_not_propagated,train/266.png,par train/266.png~train/757.png pHash 8 MAD 40.5 ECC 0.903,0
+propagation_rejected,train/268.png,"desde train/703.png (fuera de vaso, muy pequeña o junto a una lesión existente)",3213
+inconsistent_not_propagated,train/350.png,par train/350.png~train/753.png pHash 8 MAD 7.4 ECC 0.979,0
+propagation_rejected,train/359.png,"desde train/826.png (fuera de vaso, muy pequeña o junto a una lesión existente)",963
+inconsistent_not_propagated,train/782.png,par train/423.png~train/782.png pHash 4 MAD 8.6 ECC 0.922,0
+inconsistent_not_propagated,train/423.png,par train/423.png~train/782.png pHash 4 MAD 8.6 ECC 0.922,0
+inconsistent_not_propagated,train/456.png,par train/437.png~train/456.png pHash 8 MAD 7.7 ECC 0.991,0
+inconsistent_not_propagated,train/437.png,par train/437.png~train/456.png pHash 8 MAD 7.7 ECC 0.991,0
+union_identical,train/545.png,"unión con train/864.png (md5 igual=True, MAD=0.00)",219
+union_identical,train/864.png,"unión con train/545.png (md5 igual=True, MAD=0.00)",419
+propagated,train/584.png,desde train/559.png (ECC 0.986),990
+inconsistent_not_propagated,train/560.png,par train/560.png~train/747.png pHash 8 MAD 6.8 ECC 0.959,0
+inconsistent_not_propagated,train/581.png,par train/581.png~train/678.png pHash 8 MAD 8.4 ECC 0.977,0
+inconsistent_not_propagated,train/879.png,par train/607.png~train/879.png pHash 6 MAD 9.6 ECC 0.976,0
+inconsistent_not_propagated,train/607.png,par train/607.png~train/879.png pHash 6 MAD 9.6 ECC 0.976,0
+inconsistent_not_propagated,train/679.png,par train/677.png~train/679.png pHash 6 MAD 7.4 ECC 0.972,0
+inconsistent_not_propagated,train/851.png,par train/764.png~train/851.png pHash 8 MAD 17.8 ECC 0.901,0
+inconsistent_not_propagated,train/764.png,par train/764.png~train/851.png pHash 8 MAD 17.8 ECC 0.901,0
+inconsistent_not_propagated,train/764.png,par train/764.png~train/851.png pHash 8 MAD 17.8 ECC 0.901,0
+propagated,train/962.png,desde train/797.png (ECC 0.994),491
+propagation_rejected,train/962.png,"desde train/797.png (fuera de vaso, muy pequeña o junto a una lesión existente)",348
+propagation_rejected,train/962.png,"desde train/797.png (fuera de vaso, muy pequeña o junto a una lesión existente)",359
+inconsistent_not_propagated,val/11.png,par train/917.png~val/11.png pHash 6 MAD 20.3 ECC 0.955,0
+inconsistent_not_propagated,val/11.png,par train/917.png~val/11.png pHash 6 MAD 20.3 ECC 0.955,0
+inconsistent_not_propagated,train/917.png,par train/917.png~val/11.png pHash 6 MAD 20.3 ECC 0.955,0
+inconsistent_not_propagated,train/917.png,par train/917.png~val/11.png pHash 6 MAD 20.3 ECC 0.955,0
+inconsistent_not_propagated,train/946.png,par train/946.png~val/93.png pHash 8 MAD 7.7 ECC 0.986,0
+propagation_rejected,train/950.png,"desde val/50.png (fuera de vaso, muy pequeña o junto a una lesión existente)",427
+inconsistent_not_propagated,val/30.png,par val/168.png~val/30.png pHash 6 MAD 6.1 ECC 0.972,0
+inconsistent_not_propagated,val/168.png,par val/168.png~val/30.png pHash 6 MAD 6.1 ECC 0.972,0
+exclude_empty,train/738.png,máscara vacía sin corrección posible,0
+exclude_empty,train/888.png,máscara vacía sin corrección posible,0
+exclude_exact_dup,train/799.png,md5 idéntico a train/148.png (máscaras ya unidas),0
+exclude_exact_dup,train/864.png,md5 idéntico a train/545.png (máscaras ya unidas),0
+exclude_exact_dup,train/916.png,md5 idéntico a train/86.png (máscaras ya unidas),0
+exclude_manual,train/481.png,"polígono sobre un cable o catéter (hay un dispositivo implantado), no sobre una arteria coronaria",0
+exclude_manual,train/110.png,"polígono desplazado al lado del vaso, no sobre él",0

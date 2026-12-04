@@ -1,0 +1,7 @@
+- 2026-10-31 19:06 — evaluación en test de E1_unet (9 modelos, configuraciones cerradas; sin uso para decisiones de diseño)
+- 2026-10-31 23:54 — evaluación en test de E1b (4 modelos individuales + ensamble 4×TTA, umbral 0.3, área 200; configuraciones cerradas en val; sin uso para decisiones de diseño)
+- 2026-11-01 22:12 — evaluación en test de E2 (11 arquitecturas + 2 nnU-Net individuales, umbral 0.5 y post fijo; ensamble 'segb2+effb5+mednext' con TTA, umbral 0.35, área 200; todo cerrado en val; sin uso para decisiones de diseño)
+- 2026-11-02 10:55 — evaluación en test de U-Mamba Bot y Enc (E2, 20 épocas nnU-Net, umbral 0.5 y post fijo; sin uso para decisiones de diseño)
+- 2026-12-03 14:47 — evaluación en test de E3a (CV agrupado 5 folds sobre train+val limpio; ensamble 'segb3+r34' de los 5 modelos de fold, TTA, umbral 0.35, área 400; todo cerrado en OOF; sin uso para decisiones de diseño)
+- 2026-12-04 12:11 — reanálisis SIN nuevo uso: IC 95 % bootstrap de las métricas de test de E2 (mismas probabilidades ya registradas, post-proceso fijo 0.4/300, sin selección) -> results/E2_test_ci.json (code/test_cis_e2.py)
+- 2026-12-04 13:06 — evaluación en test de E3b (pseudoetiquetas de syntax, profesor por fold; ensamble 'segb3+r34', umbral 0.3, área 400; elegido en OOF y evaluado solo porque superó a E3a en OOF según la regla fijada; sin uso para decisiones de diseño)

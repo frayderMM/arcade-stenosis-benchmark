@@ -1,0 +1,19 @@
+# Data: download ARCADE from Zenodo (https://zenodo.org/records/10390295), see README
+arcade/
+arcade.zip
+
+# Manuscript drafts and personal files (not distributed with the code)
+paper/
+*.docx
+/*.pdf
+/*.zip
+
+# Clinical review package and its unblinding key
+results/revision_clinica/
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

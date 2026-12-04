@@ -1,0 +1,232 @@
+{
+ "n_images": 1000,
+ "dice_mean": 0.8478562030351092,
+ "dice_median": 0.8750249500998004,
+ "imgs_dice_lt_0.1": 5,
+ "imgs_dice_lt_0.3": 6,
+ "imgs_dice_ge_0.7": 942,
+ "share_of_total_loss_from_worst_20pct": 0.392021467020988,
+ "lesions": 1546,
+ "missed": 99,
+ "recall_by_size": {
+  "small": 0.8427184466019417,
+  "medium": 0.9689922480620154,
+  "large": 0.996116504854369
+ },
+ "missed_area_median": 469.0,
+ "detected_area_median": 1157.0,
+ "missed_contrast_median": -10.897377014160156,
+ "detected_contrast_median": -14.888298034667969,
+ "missed_with_p_max_gt_0.2": 59,
+ "fp_components": 22,
+ "fp_area_median": 600.5,
+ "fp_high_conf_pmax_gt_0.8": 4,
+ "dice_by_n_gt": {
+  "0": 0.6666666666666666,
+  "1": 0.8693119248424969,
+  "2": 0.8182776981325571,
+  "3": 0.819661070446849,
+  "4": 0.7792911497783301,
+  "5": 0.7797081168983887,
+  "6": 0.8478552669973738,
+  "7": 0.7844864086713523
+ },
+ "n_by_n_gt": {
+  "0": 3,
+  "1": 610,
+  "2": 274,
+  "3": 80,
+  "4": 20,
+  "5": 11,
+  "6": 1,
+  "7": 1
+ },
+ "error_type_worst_dice_lt_0.3": {
+  "solo_FN (lesión perdida, sin FP)": 2.0,
+  "solo_FP (lesión detectada pero FP)": 2.0,
+  "FN+FP (predice en otro sitio)": 2.0,
+  "contorno (detecta, sin FP, dice bajo)": 0.0
+ },
+ "worst_20": [
+  {
+   "id": "719.png",
+   "dice": 0.0,
+   "n_gt": 1,
+   "missed": 1,
+   "fp": 1,
+   "gt_area": 335,
+   "pred_area": 602
+  },
+  {
+   "id": "326.png",
+   "dice": 0.0,
+   "n_gt": 1,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 600,
+   "pred_area": 0
+  },
+  {
+   "id": "218.png",
+   "dice": 0.0,
+   "n_gt": 0,
+   "missed": 0,
+   "fp": 1,
+   "gt_area": 0,
+   "pred_area": 2211
+  },
+  {
+   "id": "917.png",
+   "dice": 0.0,
+   "n_gt": 2,
+   "missed": 2,
+   "fp": 1,
+   "gt_area": 890,
+   "pred_area": 294
+  },
+  {
+   "id": "18.png",
+   "dice": 0.0,
+   "n_gt": 1,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 256,
+   "pred_area": 0
+  },
+  {
+   "id": "937.png",
+   "dice": 0.227,
+   "n_gt": 1,
+   "missed": 0,
+   "fp": 1,
+   "gt_area": 243,
+   "pred_area": 1742
+  },
+  {
+   "id": "271.png",
+   "dice": 0.328,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 1272,
+   "pred_area": 775
+  },
+  {
+   "id": "332.png",
+   "dice": 0.348,
+   "n_gt": 1,
+   "missed": 0,
+   "fp": 1,
+   "gt_area": 613,
+   "pred_area": 1111
+  },
+  {
+   "id": "959.png",
+   "dice": 0.423,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 1523,
+   "pred_area": 880
+  },
+  {
+   "id": "873.png",
+   "dice": 0.423,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 1693,
+   "pred_area": 892
+  },
+  {
+   "id": "170.png",
+   "dice": 0.444,
+   "n_gt": 2,
+   "missed": 0,
+   "fp": 1,
+   "gt_area": 559,
+   "pred_area": 1900
+  },
+  {
+   "id": "221.png",
+   "dice": 0.455,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 1507,
+   "pred_area": 701
+  },
+  {
+   "id": "494.png",
+   "dice": 0.475,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 964,
+   "pred_area": 409
+  },
+  {
+   "id": "797.png",
+   "dice": 0.521,
+   "n_gt": 4,
+   "missed": 3,
+   "fp": 0,
+   "gt_area": 2125,
+   "pred_area": 972
+  },
+  {
+   "id": "869.png",
+   "dice": 0.533,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 1665,
+   "pred_area": 894
+  },
+  {
+   "id": "508.png",
+   "dice": 0.541,
+   "n_gt": 1,
+   "missed": 0,
+   "fp": 1,
+   "gt_area": 1229,
+   "pred_area": 1964
+  },
+  {
+   "id": "189.png",
+   "dice": 0.541,
+   "n_gt": 4,
+   "missed": 2,
+   "fp": 0,
+   "gt_area": 3075,
+   "pred_area": 2549
+  },
+  {
+   "id": "322.png",
+   "dice": 0.549,
+   "n_gt": 1,
+   "missed": 0,
+   "fp": 0,
+   "gt_area": 837,
+   "pred_area": 2174
+  },
+  {
+   "id": "929.png",
+   "dice": 0.55,
+   "n_gt": 2,
+   "missed": 1,
+   "fp": 0,
+   "gt_area": 661,
+   "pred_area": 732
+  },
+  {
+   "id": "112.png",
+   "dice": 0.56,
+   "n_gt": 1,
+   "missed": 0,
+   "fp": 0,
+   "gt_area": 429,
+   "pred_area": 578
+  }
+ ]
+}

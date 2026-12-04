@@ -1,0 +1,42 @@
+[
+ {
+  "val": "11.png",
+  "train": "917.png",
+  "phash_dist": 6
+ },
+ {
+  "val": "155.png",
+  "train": "677.png",
+  "phash_dist": 4
+ },
+ {
+  "val": "180.png",
+  "train": "126.png",
+  "phash_dist": 0
+ },
+ {
+  "val": "50.png",
+  "train": "950.png",
+  "phash_dist": 4
+ },
+ {
+  "val": "57.png",
+  "train": "44.png",
+  "phash_dist": 6
+ },
+ {
+  "val": "58.png",
+  "train": "218.png",
+  "phash_dist": 0
+ },
+ {
+  "val": "92.png",
+  "train": "464.png",
+  "phash_dist": 0
+ },
+ {
+  "val": "96.png",
+  "train": "774.png",
+  "phash_dist": 6
+ }
+]

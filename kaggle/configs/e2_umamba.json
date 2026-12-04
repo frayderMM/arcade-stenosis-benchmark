@@ -1,0 +1,66 @@
+{
+ "stages": [
+  "umamba"
+ ],
+ "smp_jobs": [],
+ "nnunet_jobs": [],
+ "umamba_jobs": [
+  [
+   "nnunet_run.py",
+   "train",
+   "--tag",
+   "E2_umamba_enc",
+   "--planner",
+   "default",
+   "--trainer",
+   "nnUNetTrainerUMambaEncP03",
+   "--epochs",
+   "20"
+  ],
+  [
+   "nnunet_run.py",
+   "train",
+   "--tag",
+   "E2_umamba_bot",
+   "--planner",
+   "default",
+   "--trainer",
+   "nnUNetTrainerUMambaBotP03",
+   "--epochs",
+   "20"
+  ]
+ ],
+ "n_proc_da": 2,
+ "session_h": 11.5,
+ "min_left_h": 0.5,
+ "umamba_smoke": [
+  [
+   "nnunet_run.py",
+   "train",
+   "--tag",
+   "E2_umamba_enc_smoke",
+   "--planner",
+   "default",
+   "--trainer",
+   "nnUNetTrainerUMambaEncP03",
+   "--epochs",
+   "1",
+   "--iters",
+   "5"
+  ],
+  [
+   "nnunet_run.py",
+   "train",
+   "--tag",
+   "E2_umamba_bot_smoke",
+   "--planner",
+   "default",
+   "--trainer",
+   "nnUNetTrainerUMambaBotP03",
+   "--epochs",
+   "1",
+   "--iters",
+   "5"
+  ]
+ ]
+}

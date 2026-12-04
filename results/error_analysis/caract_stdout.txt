@@ -1,0 +1,20 @@
+fallan 130 | aciertan 520
+modelo    model_agreement        fallan=    0.513 aciertan=    0.839 AUC=0.17 p_holm=2.7e-30
+etiqueta  total_lesion_area      fallan=  895.000 aciertan= 1939.000 AUC=0.20 p_holm=1.9e-25
+modelo    p_max_outside_gt       fallan=    0.813 aciertan=    0.500 AUC=0.76 p_holm=7.4e-19
+etiqueta  min_lesion_area        fallan=  620.500 aciertan= 1137.500 AUC=0.26 p_holm=4.6e-16
+etiqueta  max_elongation         fallan=    3.409 aciertan=    4.260 AUC=0.33 p_holm=8.7e-09
+etiqueta  min_lesion_contrast    fallan=   10.623 aciertan=   14.121 AUC=0.40 p_holm=0.0037
+imagen    noise_sigma            fallan=    0.833 aciertan=    0.769 AUC=0.60 p_holm=0.0073
+imagen    vessel_contrast        fallan=   49.000 aciertan=   30.000 AUC=0.59 p_holm=0.021
+etiqueta  n_lesions              fallan=    1.000 aciertan=    1.000 AUC=0.43 p_holm=0.044
+etiqueta  min_on_vessel          fallan=    0.752 aciertan=    0.816 AUC=0.43 p_holm=0.073
+imagen    border_frac            fallan=    0.009 aciertan=    0.008 AUC=0.56 p_holm=0.27
+imagen    img_mean               fallan=  124.042 aciertan=  133.027 AUC=0.44 p_holm=0.27
+imagen    sharpness              fallan=   21.807 aciertan=   19.832 AUC=0.56 p_holm=0.27
+imagen    dyn_range              fallan=  172.000 aciertan=  163.000 AUC=0.53 p_holm=0.88
+imagen    vessel_frac            fallan=    0.035 aciertan=    0.034 AUC=0.53 p_holm=0.94
+imagen    img_std                fallan=   35.992 aciertan=   34.744 AUC=0.51 p_holm=1
+etiqueta  inconsistent_pair      fallan=    0.000 aciertan=    0.000 AUC=0.50 p_holm=1
+AUC (CV) para predecir el fallo: {"solo imagen": 0.628491124260355, "solo etiqueta": 0.8070118343195267, "solo modelo": 0.9251701183431953, "imagen + etiqueta": 0.8157100591715976, "todas": 0.9414497041420119}
+clasificación: {'probable problema de etiqueta': 35, 'probable imagen difícil': 19, 'ambos': 45, 'sin explicar': 31} | señales: {'polígono en buena parte fuera del vaso': 33, 'ambos modelos coinciden con alta confianza fuera de la etiqueta': 56, 'dyn_range': 15, 'sharpness': 13, 'la zona etiquetada no es más oscura que su entorno (sin estrechamiento visible)': 7, 'noise_sigma': 17, 'vessel_contrast': 10, 'fotograma con etiquetas inconsistentes respecto de otro de la secuencia': 5, 'vessel_frac': 17, 'máscara vacía': 1} | frecuencia de señales en aciertos: {'imagen difícil': 0.4269230769230769, 'señal de etiqueta': 0.36153846153846153}

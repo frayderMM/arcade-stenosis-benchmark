@@ -1,0 +1,382 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+
+This is the configuration used by this training:
+Configuration name: 2d
+ {'data_identifier': 'nnUNetPlans_2d', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 12, 'patch_size': [512, 512], 'median_image_size_in_voxels': [512.0, 512.0], 'spacing': [1.0, 1.0], 'normalization_schemes': ['ZScoreNormalization'], 'use_mask_for_norm': [False], 'UNet_class_name': 'PlainConvUNet', 'UNet_base_num_features': 32, 'n_conv_per_stage_encoder': [2, 2, 2, 2, 1, 1, 1, 1], 'n_conv_per_stage_decoder': [2, 2, 2, 2, 1, 1, 1], 'num_pool_per_axis': [7, 7], 'pool_op_kernel_sizes': [[1, 1], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2]], 'conv_kernel_sizes': [[3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3]], 'unet_max_num_features': 512, 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'batch_dice': True} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset501_ARCADE', 'plans_name': 'nnUNetPlans', 'original_median_spacing_after_transp': [999.0, 1.0, 1.0], 'original_median_shape_after_transp': [1, 512, 512], 'image_reader_writer': 'NaturalImage2DIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'ExperimentPlanner', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 255.0, 'mean': 117.97808474326216, 'median': 119.0, 'min': 0.0, 'percentile_00_5': 40.0, 'percentile_99_5': 203.0, 'std': 33.466745372447306}}} 
+ 
+2026-11-02 01:13:21.903939: unpacking dataset... 
+2026-11-02 01:13:26.776755: unpacking done... 
+2026-11-02 01:13:26.777166: do_dummy_2d_data_aug: False 
+2026-11-02 01:13:26.782916: Using splits from existing split file: /kaggle/working/nnunet/umamba/pre/Dataset501_ARCADE/splits_final.json 
+2026-11-02 01:13:26.783279: The split file contains 1 splits. 
+2026-11-02 01:13:26.783345: Desired fold for training: 0 
+2026-11-02 01:13:26.783394: This split has 1000 training and 192 validation cases. 
+2026-11-02 01:13:26.790755: Unable to plot network architecture: 
+2026-11-02 01:13:26.790823: No module named 'hiddenlayer' 
+2026-11-02 01:13:26.797663:  
+2026-11-02 01:13:26.797750: Epoch 0 
+2026-11-02 01:13:26.797845: Current learning rate: 0.01 
+2026-11-02 01:22:29.011790: train_loss 0.0422 
+2026-11-02 01:22:29.012071: val_loss -0.1364 
+2026-11-02 01:22:29.012168: Pseudo dice [np.float32(0.2285)] 
+2026-11-02 01:22:29.012373: Epoch time: 542.22 s 
+2026-11-02 01:22:29.012459: Yayy! New best EMA pseudo Dice: 0.22849999368190765 
+2026-11-02 01:22:31.094259:  
+2026-11-02 01:22:31.094406: Epoch 1 
+2026-11-02 01:22:31.094537: Current learning rate: 0.00955 
+2026-11-02 01:30:25.580771: train_loss -0.159 
+2026-11-02 01:30:25.581105: val_loss -0.1951 
+2026-11-02 01:30:25.581255: Pseudo dice [np.float32(0.2778)] 
+2026-11-02 01:30:25.581426: Epoch time: 474.49 s 
+2026-11-02 01:30:25.581588: Yayy! New best EMA pseudo Dice: 0.23350000381469727 
+2026-11-02 01:30:27.748250:  
+2026-11-02 01:30:27.748409: Epoch 2 
+2026-11-02 01:30:27.748521: Current learning rate: 0.0091 
+2026-11-02 01:38:22.053040: train_loss -0.205 
+2026-11-02 01:38:22.053463: val_loss -0.2164 
+2026-11-02 01:38:22.053555: Pseudo dice [np.float32(0.2909)] 
+2026-11-02 01:38:22.053645: Epoch time: 474.31 s 
+2026-11-02 01:38:22.053730: Yayy! New best EMA pseudo Dice: 0.23919999599456787 
+2026-11-02 01:38:23.995980:  
+2026-11-02 01:38:23.996121: Epoch 3 
+2026-11-02 01:38:23.996286: Current learning rate: 0.00864 
+2026-11-02 01:46:18.513834: train_loss -0.2052 
+2026-11-02 01:46:18.514223: val_loss -0.2574 
+2026-11-02 01:46:18.514322: Pseudo dice [np.float32(0.3332)] 
+2026-11-02 01:46:18.514416: Epoch time: 474.52 s 
+2026-11-02 01:46:18.514490: Yayy! New best EMA pseudo Dice: 0.24860000610351562 
+2026-11-02 01:46:20.582906:  
+2026-11-02 01:46:20.583033: Epoch 4 
+2026-11-02 01:46:20.583130: Current learning rate: 0.00818 
+2026-11-02 01:54:15.495611: train_loss -0.2636 
+2026-11-02 01:54:15.496050: val_loss -0.2702 
+2026-11-02 01:54:15.496161: Pseudo dice [np.float32(0.3378)] 
+2026-11-02 01:54:15.496324: Epoch time: 474.91 s 
+2026-11-02 01:54:15.496421: Yayy! New best EMA pseudo Dice: 0.2574999928474426 
+2026-11-02 01:54:17.706638:  
+2026-11-02 01:54:17.706964: Epoch 5 
+2026-11-02 01:54:17.707088: Current learning rate: 0.00772 
+2026-11-02 02:02:12.987985: train_loss -0.2744 
+2026-11-02 02:02:12.988325: val_loss -0.3025 
+2026-11-02 02:02:12.988410: Pseudo dice [np.float32(0.3742)] 
+2026-11-02 02:02:12.988496: Epoch time: 475.28 s 
+2026-11-02 02:02:12.988564: Yayy! New best EMA pseudo Dice: 0.26919999718666077 
+2026-11-02 02:02:14.960933:  
+2026-11-02 02:02:14.961082: Epoch 6 
+2026-11-02 02:02:14.961213: Current learning rate: 0.00725 
+2026-11-02 02:10:10.215996: train_loss -0.3113 
+2026-11-02 02:10:10.216511: val_loss -0.3149 
+2026-11-02 02:10:10.216717: Pseudo dice [np.float32(0.3867)] 
+2026-11-02 02:10:10.216886: Epoch time: 475.26 s 
+2026-11-02 02:10:10.216991: Yayy! New best EMA pseudo Dice: 0.2809000015258789 
+2026-11-02 02:10:12.641851:  
+2026-11-02 02:10:12.642035: Epoch 7 
+2026-11-02 02:10:12.642153: Current learning rate: 0.00679 
+2026-11-02 02:18:07.777715: train_loss -0.3287 
+2026-11-02 02:18:07.778148: val_loss -0.355 
+2026-11-02 02:18:07.778313: Pseudo dice [np.float32(0.428)] 
+2026-11-02 02:18:07.778469: Epoch time: 475.14 s 
+2026-11-02 02:18:07.778660: Yayy! New best EMA pseudo Dice: 0.2955999970436096 
+2026-11-02 02:18:09.879026:  
+2026-11-02 02:18:09.879153: Epoch 8 
+2026-11-02 02:18:09.879311: Current learning rate: 0.00631 
+2026-11-02 02:26:06.039900: train_loss -0.3445 
+2026-11-02 02:26:06.040290: val_loss -0.3375 
+2026-11-02 02:26:06.040423: Pseudo dice [np.float32(0.4048)] 
+2026-11-02 02:26:06.040538: Epoch time: 476.16 s 
+2026-11-02 02:26:06.040632: Yayy! New best EMA pseudo Dice: 0.30649998784065247 
+2026-11-02 02:26:08.230166:  
+2026-11-02 02:26:08.230345: Epoch 9 
+2026-11-02 02:26:08.230453: Current learning rate: 0.00584 
+2026-11-02 02:34:04.469873: train_loss -0.351 
+2026-11-02 02:34:04.470155: val_loss -0.3518 
+2026-11-02 02:34:04.470325: Pseudo dice [np.float32(0.4199)] 
+2026-11-02 02:34:04.470416: Epoch time: 476.24 s 
+2026-11-02 02:34:04.470480: Yayy! New best EMA pseudo Dice: 0.31790000200271606 
+2026-11-02 02:34:06.880267:  
+2026-11-02 02:34:06.880412: Epoch 10 
+2026-11-02 02:34:06.880541: Current learning rate: 0.00536 
+2026-11-02 02:42:03.354870: train_loss -0.3704 
+2026-11-02 02:42:03.355310: val_loss -0.3748 
+2026-11-02 02:42:03.355410: Pseudo dice [np.float32(0.4402)] 
+2026-11-02 02:42:03.355510: Epoch time: 476.48 s 
+2026-11-02 02:42:03.355595: Yayy! New best EMA pseudo Dice: 0.33009999990463257 
+2026-11-02 02:42:06.121469:  
+2026-11-02 02:42:06.121690: Epoch 11 
+2026-11-02 02:42:06.121856: Current learning rate: 0.00487 
+2026-11-02 02:50:02.335197: train_loss -0.3835 
+2026-11-02 02:50:02.335573: val_loss -0.3907 
+2026-11-02 02:50:02.335688: Pseudo dice [np.float32(0.4539)] 
+2026-11-02 02:50:02.335818: Epoch time: 476.22 s 
+2026-11-02 02:50:02.335916: Yayy! New best EMA pseudo Dice: 0.3425000011920929 
+2026-11-02 02:50:04.328304:  
+2026-11-02 02:50:04.328448: Epoch 12 
+2026-11-02 02:50:04.328562: Current learning rate: 0.00438 
+2026-11-02 02:58:00.724441: train_loss -0.4055 
+2026-11-02 02:58:00.724924: val_loss -0.4275 
+2026-11-02 02:58:00.725031: Pseudo dice [np.float32(0.4887)] 
+2026-11-02 02:58:00.725130: Epoch time: 476.4 s 
+2026-11-02 02:58:00.725279: Yayy! New best EMA pseudo Dice: 0.3571000099182129 
+2026-11-02 02:58:02.916816:  
+2026-11-02 02:58:02.917011: Epoch 13 
+2026-11-02 02:58:02.917185: Current learning rate: 0.00389 
+2026-11-02 03:05:59.191828: train_loss -0.4283 
+2026-11-02 03:05:59.192171: val_loss -0.3969 
+2026-11-02 03:05:59.192301: Pseudo dice [np.float32(0.4597)] 
+2026-11-02 03:05:59.192406: Epoch time: 476.28 s 
+2026-11-02 03:05:59.192489: Yayy! New best EMA pseudo Dice: 0.36739999055862427 
+2026-11-02 03:06:01.875207:  
+2026-11-02 03:06:01.875427: Epoch 14 
+2026-11-02 03:06:01.875591: Current learning rate: 0.00338 
+2026-11-02 03:13:58.454943: train_loss -0.4461 
+2026-11-02 03:13:58.455427: val_loss -0.3864 
+2026-11-02 03:13:58.455551: Pseudo dice [np.float32(0.4468)] 
+2026-11-02 03:13:58.455724: Epoch time: 476.58 s 
+2026-11-02 03:13:58.455862: Yayy! New best EMA pseudo Dice: 0.37529999017715454 
+2026-11-02 03:14:00.957953:  
+2026-11-02 03:14:00.958213: Epoch 15 
+2026-11-02 03:14:00.958353: Current learning rate: 0.00287 
+2026-11-02 03:21:57.305890: train_loss -0.4543 
+2026-11-02 03:21:57.306283: val_loss -0.4549 
+2026-11-02 03:21:57.306369: Pseudo dice [np.float32(0.5181)] 
+2026-11-02 03:21:57.306449: Epoch time: 476.35 s 
+2026-11-02 03:21:57.306511: Yayy! New best EMA pseudo Dice: 0.38960000872612 
+2026-11-02 03:21:59.382666:  
+2026-11-02 03:21:59.382804: Epoch 16 
+2026-11-02 03:21:59.382901: Current learning rate: 0.00235 
+2026-11-02 03:29:57.370494: train_loss -0.472 
+2026-11-02 03:29:57.370812: val_loss -0.4515 
+2026-11-02 03:29:57.371053: Pseudo dice [np.float32(0.5114)] 
+2026-11-02 03:29:57.371228: Epoch time: 477.99 s 
+2026-11-02 03:29:57.371344: Yayy! New best EMA pseudo Dice: 0.4018000066280365 
+2026-11-02 03:29:59.343573:  
+2026-11-02 03:29:59.343733: Epoch 17 
+2026-11-02 03:29:59.343863: Current learning rate: 0.00181 
+2026-11-02 03:37:55.844594: train_loss -0.4924 
+2026-11-02 03:37:55.844958: val_loss -0.4723 
+2026-11-02 03:37:55.845051: Pseudo dice [np.float32(0.5312)] 
+2026-11-02 03:37:55.845239: Epoch time: 476.5 s 
+2026-11-02 03:37:55.845422: Yayy! New best EMA pseudo Dice: 0.4147000014781952 
+2026-11-02 03:37:57.692708:  
+2026-11-02 03:37:57.692894: Epoch 18 
+2026-11-02 03:37:57.693012: Current learning rate: 0.00126 
+2026-11-02 03:45:53.948626: train_loss -0.5148 
+2026-11-02 03:45:53.948937: val_loss -0.4687 
+2026-11-02 03:45:53.949018: Pseudo dice [np.float32(0.5284)] 
+2026-11-02 03:45:53.949104: Epoch time: 476.26 s 
+2026-11-02 03:45:53.949172: Yayy! New best EMA pseudo Dice: 0.4260999858379364 
+2026-11-02 03:45:55.823219:  
+2026-11-02 03:45:55.823352: Epoch 19 
+2026-11-02 03:45:55.823460: Current learning rate: 0.00067 
+2026-11-02 03:53:52.462900: train_loss -0.5304 
+2026-11-02 03:53:52.463288: val_loss -0.4595 
+2026-11-02 03:53:52.463382: Pseudo dice [np.float32(0.5179)] 
+2026-11-02 03:53:52.463489: Epoch time: 476.64 s 
+2026-11-02 03:53:52.463563: Yayy! New best EMA pseudo Dice: 0.43529999256134033 
+2026-11-02 03:53:55.092315: Training done. 
+2026-11-02 03:53:55.151497: Using splits from existing split file: /kaggle/working/nnunet/umamba/pre/Dataset501_ARCADE/splits_final.json 
+2026-11-02 03:53:55.152148: The split file contains 1 splits. 
+2026-11-02 03:53:55.152330: Desired fold for training: 0 
+2026-11-02 03:53:55.152409: This split has 1000 training and 192 validation cases. 
+2026-11-02 03:53:55.157418: predicting val_1.png 
+2026-11-02 03:53:57.527504: predicting val_10.png 
+2026-11-02 03:53:57.891072: predicting val_100.png 
+2026-11-02 03:53:58.335218: predicting val_101.png 
+2026-11-02 03:53:58.836141: predicting val_102.png 
+2026-11-02 03:53:59.297288: predicting val_103.png 
+2026-11-02 03:53:59.773128: predicting val_104.png 
+2026-11-02 03:54:00.301486: predicting val_105.png 
+2026-11-02 03:54:00.783064: predicting val_106.png 
+2026-11-02 03:54:01.366432: predicting val_107.png 
+2026-11-02 03:54:12.886420: predicting val_108.png 
+2026-11-02 03:54:13.505736: predicting val_109.png 
+2026-11-02 03:54:13.796969: predicting val_110.png 
+2026-11-02 03:54:14.040407: predicting val_111.png 
+2026-11-02 03:54:14.251952: predicting val_112.png 
+2026-11-02 03:54:14.462230: predicting val_113.png 
+2026-11-02 03:54:14.724930: predicting val_114.png 
+2026-11-02 03:54:14.972198: predicting val_115.png 
+2026-11-02 03:54:15.232293: predicting val_116.png 
+2026-11-02 03:54:15.446623: predicting val_117.png 
+2026-11-02 03:54:15.658615: predicting val_118.png 
+2026-11-02 03:54:15.873059: predicting val_119.png 
+2026-11-02 03:54:16.085115: predicting val_12.png 
+2026-11-02 03:54:16.300533: predicting val_120.png 
+2026-11-02 03:54:16.513101: predicting val_121.png 
+2026-11-02 03:54:16.726025: predicting val_122.png 
+2026-11-02 03:54:16.939960: predicting val_123.png 
+2026-11-02 03:54:17.154387: predicting val_124.png 
+2026-11-02 03:54:17.368306: predicting val_125.png 
+2026-11-02 03:54:17.581309: predicting val_126.png 
+2026-11-02 03:54:17.795212: predicting val_127.png 
+2026-11-02 03:54:18.007856: predicting val_128.png 
+2026-11-02 03:54:18.221092: predicting val_129.png 
+2026-11-02 03:54:18.431723: predicting val_13.png 
+2026-11-02 03:54:18.646268: predicting val_130.png 
+2026-11-02 03:54:18.860033: predicting val_131.png 
+2026-11-02 03:54:19.073227: predicting val_132.png 
+2026-11-02 03:54:19.288836: predicting val_133.png 
+2026-11-02 03:54:19.505396: predicting val_134.png 
+2026-11-02 03:54:19.716770: predicting val_135.png 
+2026-11-02 03:54:19.931790: predicting val_136.png 
+2026-11-02 03:54:20.144671: predicting val_137.png 
+2026-11-02 03:54:20.360639: predicting val_138.png 
+2026-11-02 03:54:20.575702: predicting val_139.png 
+2026-11-02 03:54:20.790453: predicting val_14.png 
+2026-11-02 03:54:21.006333: predicting val_140.png 
+2026-11-02 03:54:21.223326: predicting val_141.png 
+2026-11-02 03:54:21.441877: predicting val_142.png 
+2026-11-02 03:54:21.658427: predicting val_143.png 
+2026-11-02 03:54:21.873583: predicting val_144.png 
+2026-11-02 03:54:22.090012: predicting val_145.png 
+2026-11-02 03:54:22.305775: predicting val_146.png 
+2026-11-02 03:54:22.519899: predicting val_147.png 
+2026-11-02 03:54:22.733787: predicting val_148.png 
+2026-11-02 03:54:22.949012: predicting val_149.png 
+2026-11-02 03:54:23.166078: predicting val_15.png 
+2026-11-02 03:54:23.381271: predicting val_150.png 
+2026-11-02 03:54:23.597553: predicting val_151.png 
+2026-11-02 03:54:23.826244: predicting val_152.png 
+2026-11-02 03:54:24.039604: predicting val_153.png 
+2026-11-02 03:54:24.254963: predicting val_154.png 
+2026-11-02 03:54:24.469929: predicting val_156.png 
+2026-11-02 03:54:24.685861: predicting val_157.png 
+2026-11-02 03:54:24.900536: predicting val_158.png 
+2026-11-02 03:54:25.114835: predicting val_159.png 
+2026-11-02 03:54:25.331288: predicting val_16.png 
+2026-11-02 03:54:25.546172: predicting val_160.png 
+2026-11-02 03:54:25.764584: predicting val_161.png 
+2026-11-02 03:54:25.979948: predicting val_162.png 
+2026-11-02 03:54:26.193246: predicting val_163.png 
+2026-11-02 03:54:26.410219: predicting val_164.png 
+2026-11-02 03:54:26.626941: predicting val_165.png 
+2026-11-02 03:54:26.842557: predicting val_166.png 
+2026-11-02 03:54:27.058459: predicting val_167.png 
+2026-11-02 03:54:27.275427: predicting val_168.png 
+2026-11-02 03:54:27.491396: predicting val_169.png 
+2026-11-02 03:54:27.708338: predicting val_17.png 
+2026-11-02 03:54:27.924876: predicting val_170.png 
+2026-11-02 03:54:28.139643: predicting val_171.png 
+2026-11-02 03:54:28.358061: predicting val_172.png 
+2026-11-02 03:54:28.572276: predicting val_173.png 
+2026-11-02 03:54:28.788589: predicting val_174.png 
+2026-11-02 03:54:29.006987: predicting val_175.png 
+2026-11-02 03:54:29.226523: predicting val_176.png 
+2026-11-02 03:54:29.447152: predicting val_177.png 
+2026-11-02 03:54:29.664591: predicting val_178.png 
+2026-11-02 03:54:29.882794: predicting val_179.png 
+2026-11-02 03:54:30.101630: predicting val_18.png 
+2026-11-02 03:54:30.318280: predicting val_181.png 
+2026-11-02 03:54:30.535877: predicting val_182.png 
+2026-11-02 03:54:30.753011: predicting val_183.png 
+2026-11-02 03:54:30.973758: predicting val_184.png 
+2026-11-02 03:54:31.189940: predicting val_185.png 
+2026-11-02 03:54:31.408844: predicting val_186.png 
+2026-11-02 03:54:31.629117: predicting val_187.png 
+2026-11-02 03:54:31.846797: predicting val_188.png 
+2026-11-02 03:54:32.064930: predicting val_189.png 
+2026-11-02 03:54:32.282048: predicting val_19.png 
+2026-11-02 03:54:32.503632: predicting val_190.png 
+2026-11-02 03:54:32.721142: predicting val_191.png 
+2026-11-02 03:54:32.937821: predicting val_192.png 
+2026-11-02 03:54:33.156260: predicting val_193.png 
+2026-11-02 03:54:33.376858: predicting val_194.png 
+2026-11-02 03:54:33.593219: predicting val_195.png 
+2026-11-02 03:54:33.811924: predicting val_196.png 
+2026-11-02 03:54:34.029556: predicting val_197.png 
+2026-11-02 03:54:34.250294: predicting val_198.png 
+2026-11-02 03:54:34.472432: predicting val_199.png 
+2026-11-02 03:54:34.691619: predicting val_2.png 
+2026-11-02 03:54:34.908613: predicting val_20.png 
+2026-11-02 03:54:35.123300: predicting val_200.png 
+2026-11-02 03:54:35.342741: predicting val_21.png 
+2026-11-02 03:54:35.562825: predicting val_22.png 
+2026-11-02 03:54:35.781900: predicting val_23.png 
+2026-11-02 03:54:35.999257: predicting val_24.png 
+2026-11-02 03:54:36.219723: predicting val_25.png 
+2026-11-02 03:54:36.440819: predicting val_26.png 
+2026-11-02 03:54:36.661081: predicting val_27.png 
+2026-11-02 03:54:36.879351: predicting val_28.png 
+2026-11-02 03:54:37.095728: predicting val_29.png 
+2026-11-02 03:54:37.314920: predicting val_3.png 
+2026-11-02 03:54:37.536331: predicting val_30.png 
+2026-11-02 03:54:37.757251: predicting val_31.png 
+2026-11-02 03:54:37.977709: predicting val_32.png 
+2026-11-02 03:54:38.196697: predicting val_33.png 
+2026-11-02 03:54:38.416725: predicting val_34.png 
+2026-11-02 03:54:38.634671: predicting val_35.png 
+2026-11-02 03:54:38.854093: predicting val_36.png 
+2026-11-02 03:54:39.074344: predicting val_37.png 
+2026-11-02 03:54:39.293840: predicting val_38.png 
+2026-11-02 03:54:39.513621: predicting val_39.png 
+2026-11-02 03:54:39.733790: predicting val_4.png 
+2026-11-02 03:54:39.952813: predicting val_40.png 
+2026-11-02 03:54:40.172732: predicting val_41.png 
+2026-11-02 03:54:40.392052: predicting val_42.png 
+2026-11-02 03:54:40.612541: predicting val_43.png 
+2026-11-02 03:54:40.832995: predicting val_44.png 
+2026-11-02 03:54:41.056895: predicting val_45.png 
+2026-11-02 03:54:41.278326: predicting val_46.png 
+2026-11-02 03:54:41.522141: predicting val_47.png 
+2026-11-02 03:54:41.744036: predicting val_48.png 
+2026-11-02 03:54:41.963578: predicting val_49.png 
+2026-11-02 03:54:42.185440: predicting val_5.png 
+2026-11-02 03:54:42.405243: predicting val_51.png 
+2026-11-02 03:54:42.625614: predicting val_52.png 
+2026-11-02 03:54:42.846882: predicting val_53.png 
+2026-11-02 03:54:43.068981: predicting val_54.png 
+2026-11-02 03:54:43.291394: predicting val_55.png 
+2026-11-02 03:54:43.512973: predicting val_56.png 
+2026-11-02 03:54:43.733013: predicting val_59.png 
+2026-11-02 03:54:43.952121: predicting val_6.png 
+2026-11-02 03:54:44.171654: predicting val_60.png 
+2026-11-02 03:54:44.391896: predicting val_61.png 
+2026-11-02 03:54:44.612641: predicting val_62.png 
+2026-11-02 03:54:44.833846: predicting val_63.png 
+2026-11-02 03:54:45.052479: predicting val_64.png 
+2026-11-02 03:54:45.274122: predicting val_65.png 
+2026-11-02 03:54:45.495500: predicting val_66.png 
+2026-11-02 03:54:45.717133: predicting val_67.png 
+2026-11-02 03:54:45.937679: predicting val_68.png 
+2026-11-02 03:54:46.157332: predicting val_69.png 
+2026-11-02 03:54:46.376821: predicting val_7.png 
+2026-11-02 03:54:46.597440: predicting val_70.png 
+2026-11-02 03:54:46.819106: predicting val_71.png 
+2026-11-02 03:54:47.038892: predicting val_72.png 
+2026-11-02 03:54:47.259301: predicting val_73.png 
+2026-11-02 03:54:47.479024: predicting val_74.png 
+2026-11-02 03:54:47.700604: predicting val_75.png 
+2026-11-02 03:54:47.919968: predicting val_76.png 
+2026-11-02 03:54:48.137831: predicting val_77.png 
+2026-11-02 03:54:48.359547: predicting val_78.png 
+2026-11-02 03:54:48.581595: predicting val_79.png 
+2026-11-02 03:54:48.801493: predicting val_8.png 
+2026-11-02 03:54:49.020884: predicting val_80.png 
+2026-11-02 03:54:49.240054: predicting val_81.png 
+2026-11-02 03:54:49.456228: predicting val_82.png 
+2026-11-02 03:54:49.676607: predicting val_83.png 
+2026-11-02 03:54:49.895961: predicting val_84.png 
+2026-11-02 03:54:50.114821: predicting val_85.png 
+2026-11-02 03:54:50.332053: predicting val_86.png 
+2026-11-02 03:54:50.549884: predicting val_87.png 
+2026-11-02 03:54:50.768828: predicting val_88.png 
+2026-11-02 03:54:50.986332: predicting val_89.png 
+2026-11-02 03:54:51.204636: predicting val_9.png 
+2026-11-02 03:54:51.419158: predicting val_90.png 
+2026-11-02 03:54:51.635366: predicting val_91.png 
+2026-11-02 03:54:51.854062: predicting val_93.png 
+2026-11-02 03:54:52.069274: predicting val_94.png 
+2026-11-02 03:54:52.285311: predicting val_95.png 
+2026-11-02 03:54:52.504344: predicting val_97.png 
+2026-11-02 03:54:52.722340: predicting val_98.png 
+2026-11-02 03:54:52.940627: predicting val_99.png 
+2026-11-02 03:55:09.950823: Validation complete 
+2026-11-02 03:55:09.950936: Mean Validation Dice:  0.4900899372752395 
